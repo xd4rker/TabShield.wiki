@@ -1,6 +1,6 @@
 # Privacy Policy
 
-## Overview:
+### Overview:
 TabShield does not collect, track, or share any data about its users.
 
 ### Data Collection:
